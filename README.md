@@ -64,5 +64,160 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-TokenZero is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://tokenzero.sh/
+TokenZero (tokenzero.sh) describes itself as the independent ledger of record for AI spend: metering, attribution, budget control and audit for every model call an agent makes, with one signed, chained receipt per call that anyone can verify. Teams either point their SDK's base URL at its OpenAI-, Anthropic- and Gemini-compatible gateway sensor or push usage they already log in record-only mode. It is bring-your-own-key (customers pay model providers directly), free to start, and also ships a CLI, an MCP server, a GitHub Action and public model pricing benchmarks.
+
+**Areas:** Company · AI · LLM Gateway · AI Cost Management · Metering · Observability · Audit · FinOps · MCP
+
+## TokenZero on APIs.io
+
+Everything profiled for TokenZero is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/tokenzero-sh/](https://apis.io/providers/tokenzero-sh/)** — or go straight to one of the APIs or properties below.
+
+### APIs (21)
+
+- [TokenZero Audit API](https://apis.io/apis/tokenzero-sh/tokenzero-sh-audit-api/) — The Audit API from TokenZero, for audit.
+- [TokenZero Badge API](https://apis.io/apis/tokenzero-sh/tokenzero-sh-badge-api/) — The Badge API from TokenZero, for badge.
+- [TokenZero Billing API](https://apis.io/apis/tokenzero-sh/tokenzero-sh-billing-api/) — The Billing API from TokenZero, for billing.
+- [TokenZero Budgets API](https://apis.io/apis/tokenzero-sh/tokenzero-sh-budgets-api/) — The Budgets API from TokenZero, for budgets.
+- [TokenZero Demo API](https://apis.io/apis/tokenzero-sh/tokenzero-sh-demo-api/) — The Demo API from TokenZero, for demo.
+- [TokenZero Doctor API](https://apis.io/apis/tokenzero-sh/tokenzero-sh-doctor-api/) — The Doctor API from TokenZero, for doctor.
+- [TokenZero Estimate API](https://apis.io/apis/tokenzero-sh/tokenzero-sh-estimate-api/) — The Estimate API from TokenZero, for estimate.
+- [TokenZero GitHub API](https://apis.io/apis/tokenzero-sh/tokenzero-sh-github-api/) — The Github API from TokenZero, for github.
+- [TokenZero Ledger API](https://apis.io/apis/tokenzero-sh/tokenzero-sh-ledger-api/) — The Ledger API from TokenZero, for ledger.
+- [TokenZero MCP API](https://apis.io/apis/tokenzero-sh/tokenzero-sh-mcp-api/) — The Mcp API from TokenZero, for mcp.
+- [TokenZero Messages API](https://apis.io/apis/tokenzero-sh/tokenzero-sh-messages-api/) — The Messages API from TokenZero, for messages.
+- [TokenZero Pricing API](https://apis.io/apis/tokenzero-sh/tokenzero-sh-pricing-api/) — The Pricing API from TokenZero, for pricing.
+- [TokenZero Records API](https://apis.io/apis/tokenzero-sh/tokenzero-sh-records-api/) — The Records API from TokenZero, for records.
+- [TokenZero Responses API](https://apis.io/apis/tokenzero-sh/tokenzero-sh-responses-api/) — The Responses API from TokenZero, for responses.
+- [TokenZero Signup API](https://apis.io/apis/tokenzero-sh/tokenzero-sh-signup-api/) — The Signup API from TokenZero, for signup.
+- [TokenZero Simulate API](https://apis.io/apis/tokenzero-sh/tokenzero-sh-simulate-api/) — The Simulate API from TokenZero, for simulate.
+- [TokenZero Status API](https://apis.io/apis/tokenzero-sh/tokenzero-sh-status-api/) — The Status API from TokenZero, for status.
+- [TokenZero Support API](https://apis.io/apis/tokenzero-sh/tokenzero-sh-support-api/) — The Support API from TokenZero, for support.
+- [TokenZero V1beta API](https://apis.io/apis/tokenzero-sh/tokenzero-sh-v1beta-api/) — The V1beta API from TokenZero, for v1beta.
+- [TokenZero Workspaces API](https://apis.io/apis/tokenzero-sh/tokenzero-sh-workspaces-api/) — The Workspaces API from TokenZero, for workspaces.
+- [TokenZero Chat Completions API](https://apis.io/apis/tokenzero-sh/tokenzero-sh-chat-completions-api/) — The Chat Completions API from TokenZero, for chat completions.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [TokenZero Agentic Access](https://apis.io/agentic-access/tokenzero-sh/tokenzero-sh-agentic-access/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [TokenZero Openapi Overlay](https://apis.io/overlays/tokenzero-sh/tokenzero-sh-openapi-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [TokenZero API Rules](https://apis.io/rules/tokenzero-sh/tokenzero-sh-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [TokenZero Authentication](https://apis.io/security/tokenzero-sh/tokenzero-sh-authentication/)
+- [TokenZero Domain Security](https://apis.io/security/tokenzero-sh/tokenzero-sh-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [TokenZero Plans Pricing](https://apis.io/plans/tokenzero-sh/tokenzero-sh-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [TokenZero Rate Limits](https://apis.io/rate-limits/tokenzero-sh/tokenzero-sh-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://tokenzero.sh/)
+- [Documentation](https://tokenzero.sh/guides)
+- [API reference](https://tokenzero.sh/openapi.json)
+- [Pricing](https://tokenzero.sh/#pricing)
+- [Sign up](https://tokenzero.sh/dashboard)
+- [Support](https://tokenzero.sh/support)
+- [Trust centre](https://tokenzero.sh/trust)
+- [Terms of service](https://tokenzero.sh/terms)
+- [Privacy policy](https://tokenzero.sh/privacy)
+- [GitHub](https://github.com/tokenzero-ai)
+- [Status](https://tokenzero.sh/status)
+
+## API Evangelist rating
+
+**Kin Score 56.6** — strong · rubric 0.45.0 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 71.7 |
+| Contract quality | 44.3 |
+| Contract governance | 65.5 |
+| Operational transparency | 50.5 |
+| Developer ergonomics | 55.8 |
+| Access clarity | 57.9 |
+
+**Agent readiness 38.8** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | documented (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | flavored (partial credit) |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | full |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+
+**Regulatory alignment 22.8** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/tokenzero-sh/](https://apis.io/providers/tokenzero-sh/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for TokenZero: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/tokenzero-sh/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
